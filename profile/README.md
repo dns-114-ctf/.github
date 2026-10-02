@@ -9,7 +9,7 @@ Writeups and solutions from security competitions.
 | Root-Me | Web, crypto, forensics, network |
 | HackTheBox | Machines, challenges, pro labs |
 | TryHackMe | Learning paths, CTF rooms |
-| GCC | French academic competition |
+| CyLab | CyLab Security Academy |
 
 ## Categories
 
